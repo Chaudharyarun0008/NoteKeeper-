@@ -1,0 +1,28 @@
+{
+  "name": "notesphere",
+  "version": "1.0.0",
+  "description": "A Notes Management System built with Node.js, Express.js, HTML, CSS, and File System.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js",
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [
+    "notes",
+    "notes-management",
+    "nodejs",
+    "express",
+    "filesystem",
+    "html",
+    "css",
+    "crud"
+  ],
+  "author": "Arun Chaudhary",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "^7.4.0",
+    "mongoose": "^9.7.2"
+  }
+}

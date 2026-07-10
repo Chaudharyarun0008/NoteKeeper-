@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoteSphere | Notes Management System</title>
+    <link rel="stylesheet" href="notes.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>📝 NoteSphere</h1>
+            <p class="subtitle">Organize your daily notes with ease.</p>
+        </header>
+
+        <div class="card">
+
+            <h2>Add New Note</h2>
+
+            <form action="/addNote" method="POST">
+
+                <label for="date">Date</label>
+                <input
+                    type="date"
+                    id="date"
+                    name="date"
+                    required
+                >
+
+                <label for="note">Note</label>
+
+                <textarea
+                    id="note"
+                    name="note"
+                    rows="5"
+                    placeholder="Write your note here..."
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    💾 Save Note
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Search Notes By Date</h2>
+
+            <form action="/filter" method="POST">
+
+                <label for="filterDate">Select Date</label>
+
+                <input
+                    type="date"
+                    id="filterDate"
+                    name="filterDate"
+                    required
+                >
+
+                <button type="submit">
+                    🔍 Search Notes
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="card center">
+
+            <a href="/notes" class="view-btn">
+                📖 View All Notes
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Delete Note</h2>
+
+            <form action="/delete" method="POST">
+
+                <label for="deleteDate">Select Date</label>
+
+                <input
+                    type="date"
+                    id="deleteDate"
+                    name="date"
+                    required
+                >
+
+                <button type="submit" class="delete-btn">
+                    🗑 Delete Note
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 NoteSphere | Notes Management System</p>
+    </footer>
+
+</body>
+
+</html>
